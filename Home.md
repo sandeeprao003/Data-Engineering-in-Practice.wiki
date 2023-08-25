@@ -10,8 +10,8 @@
 
 
 ## Data Exploration and Cleaning in Staging Area (Branch)
- 
-Checking for Null 
+* Get Row Count and Schema outlook
+* Checking for Null or nan
 
 Data Cleaning is done in the Staging branch and once the data is clean we push the data to Production branch
 
