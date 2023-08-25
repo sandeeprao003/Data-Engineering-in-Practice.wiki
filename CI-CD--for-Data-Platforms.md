@@ -8,13 +8,36 @@
 ## When do we use CI/CD for data platforms?
 * With CI/CD tools - provision, deploy and manage resource needed for data pipelines (S3, Serverless Microservices for ETL taskS)
 * With AWS Cloudformation or Terraform can manage infrastructure with ease to provision resources for testing, staging and live environment
-* SQL Unit tests can be automated to test the ETL logic behind the data Transformation
-* GIT Hub Actions workflow can complies SQL scripts and run unit tests
-   
+* **SQL Unit tests**:  can be automated to test the ETL logic behind the data Transformation
+* **UNIT Test**: GIT Hub Actions workflow can complies SQL scripts and run unit tests
+* **Integration Test** : ETL Process Validation can be done by automated integration Testing. 
+* **Monitoring Data Pipeline**: Using CI/CD IAC to provision Notification Topics and Alarms for ETL resources, ie lambda. 
+* Receive Notification - via selected channel if something is wrong with ETL Channels ( Ex: Number of Error reaches Threshold)
+Cloud formation Example is below:
+
+# Setting up CI/CD pipleline for a data platform
+1. Create Repository : store the ETL Scripts
+1. Build Setup : to collect all required code package to compile the service. For AWS Lambda services to load S3 -> Lambda, we need to build the package
+
+![image](https://github.com/sandeeprao003/Data-Engineering-in-Practice/assets/7313410/96c5728a-ed17-4b3c-a141-22ed26344e0c)
+![image](https://github.com/sandeeprao003/Data-Engineering-in-Practice/assets/7313410/c3c55c5e-917e-4168-8782-c6abfeda50e8)
+
+1. Testing : Both Unit and Integration Test using Test framework such as Pytest and configure Git Action in CI/CD pipleline to execute tests when there is merge into master branch. Example such as Pytest test.py, npm run test for AWS lambda. 
+1. Deploy Staging : 
 
 
 
 
+
+
+
+
+
+
+
+
+
+![image](https://github.com/sandeeprao003/Data-Engineering-in-Practice/assets/7313410/1fa3acf1-ace2-4345-a9b5-7ffddeddd028)
 
 
 
