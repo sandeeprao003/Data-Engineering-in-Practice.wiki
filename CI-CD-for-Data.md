@@ -6,6 +6,26 @@
 * Every update to the Production Data, run CI Test and only then promote the data to production.
 
 # How to Implement CI/CD for the Data with LakeFS ( similar like GIT)
+*  Like GIT, lakeFS provides hooks that allow automation of checks and validations of data on the LakeFS Branches
+*  The Checks can be triggered by data operations like committing, merging etc
+*  hooks are run remotely on a server, and they are guaranteed to run when the appropriate events is triggered
+
+## Below hooks are supported by LakeFS, you can implement CI/CD pipelines on your data lakes
+* pre-merge
+* pre-commit
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
