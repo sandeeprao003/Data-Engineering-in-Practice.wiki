@@ -9,7 +9,7 @@
 * With CI/CD tools - provision, deploy and manage resource needed for data pipelines (S3, Serverless Microservices for ETL taskS)
 * With AWS Cloudformation or Terraform can manage infrastructure with ease to provision resources for testing, staging and live environment
 * SQL Unit tests can be automated to test the ETL logic behind the data Transformation
-* GIT Hub Actions workflow can complies out SQL scripts and run unit tests
+* GIT Hub Actions workflow can complies SQL scripts and run unit tests
    
 
 
