@@ -5,15 +5,15 @@
 * Create Mock or Sample Production like Data for validation
 * LakeFS allows to **create Test Branch** (having Production like data) and its a meta data only operation
 * LakeFS uses ZERO COPY Cloning (Pointer Reference  to the Production data) and get access to all of the data without duplicating it
-* 
-
-- 
+* Reference: https://www.youtube.com/watch?v=hpgrJHLqQck&t=1s
 
 
 
-## Checking for Null 
+## Data Exploration and Cleaning in Staging Area (Branch)
+ 
+Checking for Null 
 
-Data Cleaning is done in the Staging branch and once the data is clean we push the data to Production brach
+Data Cleaning is done in the Staging branch and once the data is clean we push the data to Production branch
 
 
 **How LakeFS provides development environment **
