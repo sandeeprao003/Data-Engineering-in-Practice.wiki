@@ -22,7 +22,7 @@ Cloud formation Example is below:
 ![image](https://github.com/sandeeprao003/Data-Engineering-in-Practice/assets/7313410/96c5728a-ed17-4b3c-a141-22ed26344e0c)
 ![image](https://github.com/sandeeprao003/Data-Engineering-in-Practice/assets/7313410/c3c55c5e-917e-4168-8782-c6abfeda50e8)
 
-1. Testing : Both Unit and Integration Test using Test framework such as Pytest and configure Git Action in CI/CD pipleline to execute tests when there is merge into master branch. Example such as Pytest test.py, npm run test for AWS lambda. 
+1. Testing : Both Unit and Integration Test written using pytest Framework and configure Gitflow Actions to run "**pytest test.py**" or **npm run test** for our **AWS lambda** everytime we merge into master branch.  
 1. Deploy Staging : 
 
 
