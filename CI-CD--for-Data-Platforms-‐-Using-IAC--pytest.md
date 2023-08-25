@@ -23,7 +23,9 @@ Cloud formation Example is below:
 ![image](https://github.com/sandeeprao003/Data-Engineering-in-Practice/assets/7313410/c3c55c5e-917e-4168-8782-c6abfeda50e8)
 
 1. Testing : Both Unit and Integration Test written using pytest Framework and configure Gitflow Actions to run "**pytest test.py**" or **npm run test** for our **AWS lambda** everytime we merge into master branch.  
-1. Deploy Staging : 
+1. Deploy Staging : After successful build + Test - > Deploy in Staging Environment -> Configure CI/CD pipeline to access setting relevant to particular **environment using IAC  ** and finally deploy.
+![image](https://github.com/sandeeprao003/Data-Engineering-in-Practice/assets/7313410/f04ecacd-a712-419e-a688-f12d676f5280)
+
 
 
 
