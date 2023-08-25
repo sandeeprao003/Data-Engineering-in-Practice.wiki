@@ -35,6 +35,7 @@ df.write.option("Header",True)\
 ![image](https://github.com/sandeeprao003/Data-Engineering-in-Practice/assets/7313410/87a3091b-f343-4f95-a8c1-24b8a072ebf5)
 
 
+## Data Quality Attributes: 
 
-
+![image](https://github.com/sandeeprao003/Data-Engineering-in-Practice/assets/7313410/6b51f570-38df-40cf-a59b-910760ed2d51)
 
