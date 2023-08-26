@@ -27,21 +27,13 @@ Cloud formation Example is below:
 ![image](https://github.com/sandeeprao003/Data-Engineering-in-Practice/assets/7313410/f04ecacd-a712-419e-a688-f12d676f5280)
 
 
-
-
-
-
-
-
-
-
-
-
+# References: 
+https://towardsdatascience.com/continuous-integration-and-deployment-for-data-platforms-817bf1b6bed1
 
 
 ![image](https://github.com/sandeeprao003/Data-Engineering-in-Practice/assets/7313410/1fa3acf1-ace2-4345-a9b5-7ffddeddd028)
 
-https://towardsdatascience.com/continuous-integration-and-deployment-for-data-platforms-817bf1b6bed1
+
 
 
 
