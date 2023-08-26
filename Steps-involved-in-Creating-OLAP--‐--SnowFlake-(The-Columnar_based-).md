@@ -1,0 +1,19 @@
+MDX - Queries 
+
+# What are OLAP Cubes? 
+* Before the Advent of Cloud Data Warehouse, OLAP was dependent on OLAP Cubes. 
+* Traditional OLAP Cubes serves as multidimensional staging platform into organized structure for more efficient analysis.
+* They are grouped by Business Function -> to easily find answers to Business Questions
+* OLAP Cubes were developed one or more layer atop of a single two-dimensional table.
+* For ex: Sales data analysis make use of OLAP cube that includes SIX data dimensions: Sales person, region, dollar amount sold, product type, month and year. Prior to the advent of the modern cloud data warehouse, data analysts custom-created OLAP cubes to process and analyze the specific data layers needed to support the inquiry at hand
+
+# OLAP Cubes in Modern Cloud Data Warehouse
+* CDW don't requires OLAP Cubes as it can handle large data with its massive compute power. 
+* However one can continue to run OLAP query with in CDW such as Snowflake
+
+
+
+# Snowflake: Columnar-based and Horizontally Partitioned
+That mean row of data is stored in same micro-partition 
+
+## What is Columnar database? 
