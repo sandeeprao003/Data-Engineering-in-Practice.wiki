@@ -11,6 +11,17 @@ MDX - Queries
 * CDW don't requires OLAP Cubes as it can handle large data with its massive compute power. 
 * However one can continue to run OLAP query with in CDW such as Snowflake
 
+# 4 Primary STEPS Involved in OLAP
+Steps involves: Data Extraction and loading into CDW or Data lake -> Preparing the Data -> Building the Cube if need -> Accessing the Data for Analysis
+
+1. Data Extraction : 
+1. Data Preparation :
+1. Building Cubes : 
+1. Accessing Data :
+
+
+
+
 
 
 # Snowflake: Columnar-based and Horizontally Partitioned
