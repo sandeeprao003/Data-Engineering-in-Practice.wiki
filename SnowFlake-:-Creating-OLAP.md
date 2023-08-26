@@ -1,4 +1,3 @@
-MDX - Queries 
 
 # What are OLAP Cubes? 
 * Before the Advent of Cloud Data Warehouse, OLAP was dependent on OLAP Cubes. 
@@ -25,4 +24,11 @@ Steps involves: Data Extraction and loading into CDW or Data lake -> Preparing t
 # Snowflake: Columnar-based and Horizontally Partitioned
 That mean row of data is stored in same micro-partition 
 
-## What is Columnar database? 
+![image](https://github.com/sandeeprao003/Data-Engineering-in-Practice/assets/7313410/c7d236cd-e4aa-4d99-8660-cb9d99295a9b)
+
+
+## What is Columnar database?
+- Data is stored in columns instead of ROWS. This is efficient in read / Write of Data. Query works faster.
+- Due to its columnar structure, it can store more data in small space and only the column that need to be used are retrieved .
+- The data is stored in record order
+- 
