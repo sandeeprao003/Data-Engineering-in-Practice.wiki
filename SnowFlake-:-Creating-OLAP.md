@@ -25,6 +25,7 @@ Steps involves: Data Extraction and loading into CDW or Data lake -> Preparing t
 That mean row of data is stored in same micro-partition 
 
 ![image](https://github.com/sandeeprao003/Data-Engineering-in-Practice/assets/7313410/c7d236cd-e4aa-4d99-8660-cb9d99295a9b)
+https://community.snowflake.com/s/article/understanding-micro-partitions-and-data-clustering
 
 
 ## What is Columnar database?
