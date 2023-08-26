@@ -14,14 +14,12 @@ MDX - Queries
 # 4 Primary STEPS Involved in OLAP
 Steps involves: Data Extraction and loading into CDW or Data lake -> Preparing the Data -> Building the Cube if need -> Accessing the Data for Analysis
 
-1. Data Extraction : 
-1. Data Preparation :
-1. Building Cubes : 
-1. Accessing Data :
-
-
-
-
+1. Data Extraction : Extract and load into Unified Storage System
+1. Data Preparation : The Preparation step involves
+  -  Integrating, Cleaning, De-duplicating, Restructuring, Filtering, Aggregating and Joining if needed
+  - To ensure Data Quality, extracted data must be Transformed, Tested and Documented.
+3. Building Cubes : If necessary the DE will create Cubes for data analysis , Model and deploy them to dedicated server
+4. Accessing Data : Data available for the Query used in BI Dashboards
 
 
 # Snowflake: Columnar-based and Horizontally Partitioned
