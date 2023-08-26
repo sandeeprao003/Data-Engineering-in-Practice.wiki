@@ -33,3 +33,6 @@ https://community.snowflake.com/s/article/understanding-micro-partitions-and-dat
 - Due to its columnar structure, it can store more data in small space and only the column that need to be used are retrieved .
 - The data is stored in record order
 - 
+
+# Performance Turing in OLAP Queries
+https://activeviam.com/olap-performance-tuning-tips/
