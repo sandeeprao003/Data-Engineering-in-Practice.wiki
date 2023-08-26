@@ -8,4 +8,6 @@
 
 3. To check the string length use -> "length"
 
-4. 
+4. when joining two tables, mention the from clause "Left Table" -> then "Join Type" ->then "Left Table" -> then "Column Match Criteria" 
+
+5. 
