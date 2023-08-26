@@ -1,0 +1,1 @@
+https://www.linkedin.com/advice/0/what-some-common-olap-query-performance-issues-how-troubleshoot
