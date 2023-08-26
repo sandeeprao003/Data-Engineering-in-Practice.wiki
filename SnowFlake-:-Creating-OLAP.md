@@ -28,7 +28,7 @@ That mean row of data is stored in same micro-partition
 https://community.snowflake.com/s/article/understanding-micro-partitions-and-data-clustering
 
 
-## What is Columnar database?
+## What is Columnar database? https://www.techtarget.com/searchdatamanagement/definition/columnar-database
 - Data is stored in columns instead of ROWS. This is efficient in read / Write of Data. Query works faster.
 - Due to its columnar structure, it can store more data in small space and only the column that need to be used are retrieved .
 - The data is stored in record order
