@@ -19,11 +19,13 @@ Use EXPLAIN to check the cost of the Query -> use this measure to reduce the cos
 
     
 **SUB-Query**
-https://mode.com/sql-tutorial/sql-performance-tuning/
+https://mode.com/sql-tutorial/sql-performance-tuning/ Str
 
 **Window Function**
 https://mode.com/sql-tutorial/sql-performance-tuning/
 
+**String Function to Clean String**
+https://mode.com/sql-tutorial/sql-string-functions-for-cleaning/
 
 
 
