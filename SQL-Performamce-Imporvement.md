@@ -27,6 +27,8 @@ https://mode.com/sql-tutorial/sql-performance-tuning/
 **String Function to Clean String**
 https://mode.com/sql-tutorial/sql-string-functions-for-cleaning/
 
+**Leet Code**
+https://leetcode.com/problems/rising-temperature/?envType=study-plan-v2&envId=top-sql-50
 
 
 # Reference 
