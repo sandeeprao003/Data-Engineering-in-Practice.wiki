@@ -18,9 +18,11 @@
 Use EXPLAIN to check the cost of the Query -> use this measure to reduce the cost of the Query
 
     
+**SUB-Query**
+https://mode.com/sql-tutorial/sql-performance-tuning/
 
-
-
+**Window Function**
+https://mode.com/sql-tutorial/sql-performance-tuning/
 
 
 
